@@ -21,7 +21,7 @@ jobs:
           client-id: ${{ vars.OSPO_AUTOMATION_APP_ID }}
           private-key: ${{ secrets.OSPO_AUTOMATION_APP_KEY }}
       - name: Run evergreen action
-        uses: github-community-projects/evergreen@983fbbf2e1451d149316354ec231030cff42fed1  # 2.3.12
+        uses: github-community-projects/evergreen@c26ac8ce6fa3609791a99e97c48131ba6ab3b6a8  # 2.3.13
         env:
           GH_APP_ID: ${{ vars.OSPO_AUTOMATION_APP_ID }}
           GH_APP_INSTALLATION_ID: ${{ vars.OSPO_AUTOMATION_INSTALLATION_ID }}
